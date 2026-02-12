@@ -1,0 +1,7 @@
+[submodule "momo_professions"]
+	path = momo_professions
+	url = https://github.com/cloudyluna/momo_professions
+[submodule "cdda-tankmod-revived-mod"]
+	path = cdda-tankmod-revived-mod
+	url = https://github.com/cloudyluna/cdda-tankmod-revived-mod.git
+	branch = bn-0.10-only
